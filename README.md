@@ -9,6 +9,7 @@ Lately I build with coding agents every day, and I care about making that safe: 
 ## Projects
 
 - **[docassistant](https://github.com/sebbers/docassistant)**: RAG assistant for Stripe and PayPal integration questions: hybrid retrieval, role-based access, guardrails, eval-gated prompt releases, Prometheus metrics. Python, FastAPI, Qdrant.
+- **[webhook-chaos](https://github.com/sebbers/webhook-chaos)**: Replays Stripe and PayPal webhooks the way they fail in production (duplicates, concurrent races, out-of-order refunds, retries, bad signatures) and checks your handler stays correct. TypeScript, Node.js.
 
 Most of my professional work is in private company repositories; LinkedIn has the details.
 
