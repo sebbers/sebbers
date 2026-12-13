@@ -1,6 +1,6 @@
 # Sebastian Roeder
 
-Senior full-stack engineer in San Francisco. I build payments, billing and commerce systems: checkout, subscriptions, licensing, refunds and sales tax, plus the admin tools that run them. Mostly TypeScript, React, Node.js and PostgreSQL, with some Python.
+Senior full-stack engineer in San Francisco. I build payments, billing and commerce systems: checkout, subscriptions, licensing, refunds and sales tax, plus the admin tools that run them. Mostly TypeScript, React, Node.js, MongoDB and PostgreSQL, with some Python.
 
 Since 2018 I've been at Digital Anarchy, where I architected and built [cloud.digitalanarchy.com](https://cloud.digitalanarchy.com), the store, billing and licensing platform behind all of the company's online sales: 10,000+ payments and 1,200+ subscription renewals across Stripe, PayPal and Braintree. That code is private. The [portfolio](https://sebbers.github.io) describes it with public press.
 
